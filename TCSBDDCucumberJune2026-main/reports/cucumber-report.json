@@ -1,0 +1,84 @@
+[
+  {
+    "description": "    phpFlight End to end functinality validation",
+    "elements": [
+      {
+        "description": "",
+        "id": "phpflight-end-to-end-scenario;phpflight-end-to-end-validation",
+        "keyword": "Scenario",
+        "line": 8,
+        "name": "phpFlight End to end validation",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 4469944700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 10,
+            "name": "User opens the php application",
+            "match": {
+              "location": "features\\stepDefinitions\\phpFlightsSteps.ts:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2112095499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "User Signs up",
+            "match": {
+              "location": "features\\stepDefinitions\\phpFlightsSteps.ts:14"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 2161861999,
+              "error_message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator(':text-is(\"Customer Signup\")')\nExpected: visible\nError: strict mode violation: locator(':text-is(\"Customer Signup\")') resolved to 2 elements:\n    1) <span class=\"font-medium\">Customer Signup</span> aka getByText('Customer Signup').first()\n    2) <span>Customer Signup</span> aka getByText('Customer Signup').nth(1)\n\nCall log:\n\u001b[2m  - Expect \"to.be.visible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator(':text-is(\"Customer Signup\")')\u001b[22m\n\n    at captureRawStack (C:\\Users\\clmadmin\\Downloads\\flightPhpProject\\TCSBDDCucumberJune2026-main\\node_modules\\playwright-core\\lib\\coreBundle.js:3172:17)\n    at callMatcherAsStep (C:\\Users\\clmadmin\\Downloads\\flightPhpProject\\TCSBDDCucumberJune2026-main\\node_modules\\playwright\\lib\\matchers\\expect.js:12877:57)\n    at Object.toBeVisible (C:\\Users\\clmadmin\\Downloads\\flightPhpProject\\TCSBDDCucumberJune2026-main\\node_modules\\playwright\\lib\\matchers\\expect.js:12867:23)\n    at phpLoginPage.signup (C:\\Users\\clmadmin\\Downloads\\flightPhpProject\\TCSBDDCucumberJune2026-main\\pages\\phpLoginPage.ts:26:30)\n    at async World.<anonymous> (C:\\Users\\clmadmin\\Downloads\\flightPhpProject\\TCSBDDCucumberJune2026-main\\features\\stepDefinitions\\phpFlightsSteps.ts:17:5)"
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 798254099
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2019499
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@smoke,",
+            "line": 6
+          },
+          {
+            "name": "@regression",
+            "line": 6
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "phpflight-end-to-end-scenario",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "phpFlight End to end scenario",
+    "tags": [],
+    "uri": "features\\phpflights.feature"
+  }
+]
